@@ -1,0 +1,125 @@
+/* Paleta pastel rosa */
+:root {
+  --rosa-claro: #ffe4ec;
+  --rosa: #ffb6c1;
+  --rosa-fuerte: #ff6fa5;
+  --blanco: #fff;
+  --gris-suave: #f9f9f9;
+  --gris-texto: #444;
+}
+
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, var(--rosa-claro), var(--rosa));
+  color: var(--gris-texto);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.container {
+  background: var(--blanco);
+  padding: 24px;
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  max-width: 500px;
+  width: 90%;
+  text-align: center;
+  transition: transform 0.2s ease-in-out;
+}
+
+.container:hover {
+  transform: scale(1.02);
+}
+
+h1 {
+  margin-bottom: 20px;
+  color: var(--rosa-fuerte);
+  font-family: "Dancing Script", cursive;
+  font-size: 2.5rem;
+}
+
+h2 {
+  color: var(--rosa);
+  font-family: "Dancing Script", cursive;
+  margin-bottom: 10px;
+}
+
+.form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+input[type="text"] {
+  flex: 1;
+  padding: 10px;
+  border: 2px solid var(--rosa);
+  border-radius: 8px;
+  outline: none;
+  font-size: 1rem;
+  font-family: "Poppins", sans-serif;
+  transition: 0.2s;
+}
+
+input[type="text"]:focus {
+  border-color: var(--rosa-fuerte);
+  box-shadow: 0 0 6px var(--rosa);
+}
+
+button {
+  padding: 10px 14px;
+  border: none;
+  border-radius: 8px;
+  background: var(--rosa-fuerte);
+  color: var(--blanco);
+  font-weight: bold;
+  font-family: "Poppins", sans-serif;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.1s;
+}
+
+button:hover {
+  background: var(--rosa);
+  transform: translateY(-2px);
+}
+
+button:active {
+  transform: scale(0.95);
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  text-align: left;
+  font-family: "Poppins", sans-serif;
+}
+
+li {
+  padding: 10px;
+  background: var(--gris-suave);
+  margin: 6px 0;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.delete {
+  background: transparent;
+  border: none;
+  color: var(--rosa-fuerte);
+  font-size: 1.1rem;
+  cursor: pointer;
+}
+
+#resultado {
+  margin-top: 20px;
+  font-weight: bold;
+  font-size: 1.3rem;
+  font-family: "Dancing Script", cursive;
+  color: var(--rosa-fuerte);
+}

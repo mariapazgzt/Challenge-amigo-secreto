@@ -1,0 +1,34 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Amigo Secreto</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>🎁 Amigo Secreto</h1>
+
+    <div class="form">
+      <input id="amigo" type="text" placeholder="Escribe un nombre" />
+      <button id="btnAdicionar">Adicionar</button>
+      <button id="btnLimpiar" title="Limpiar lista">Limpiar</button>
+    </div>
+
+    <section>
+      <h2>Lista de amigos</h2>
+      <ul id="listaAmigos"></ul>
+    </section>
+
+    <div class="sorteo">
+      <button id="btnSortear">Sortear Amigo</button>
+      <p id="resultado" aria-live="polite"></p>
+    </div>
+  </main>
+
+  <!-- Carga el script al final para que el DOM exista -->
+  <script src="app.js"></script>
+</body>
+</html>
