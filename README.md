@@ -14,16 +14,6 @@ Bienvenido/a al proyecto **Amigo Secreto** 👯‍♀️, una aplicación simple
 
 ---
 
-## 🖼️ Vista previa  
-
-(agregar captura de pantalla aquí cuando publiques tu app)  
-
-Ejemplo:  
-
-![Demo del proyecto](https://via.placeholder.com/600x300?text=Amigo+Secreto+Demo)
-
----
-
 ## 🛠️ Tecnologías utilizadas  
 
 - 🌐 **HTML5** → estructura de la página  
@@ -57,16 +47,6 @@ Welcome to **Secret Friend**, an interactive web app where you can add friends' 
 ✅ **Validate input:** if the input field is empty, an alert will appear.  
 ✅ **View the list:** all entered names are displayed on the page.  
 ✅ **Random draw:** click **"Draw Friend"** to randomly select the secret friend.  
-
----
-
-## 🖼️ Preview  
-
-(Add a screenshot here once your app is published)  
-
-Example:  
-
-![Project Demo](https://via.placeholder.com/600x300?text=Secret+Friend+Demo)
 
 ---
 
